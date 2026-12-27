@@ -16,7 +16,7 @@ Web uygulamaları, Windows masaüstü araçları, sistem ve ağ yönetimi yazıl
 
 ## Açık kaynak projelerim
 
-Açık kaynak projelerimi [Softviser](https://github.com/softviser) hesabı altında paylaşıyorum.
+Açık kaynak projelerimi [Softviser](https://github.com/softviser) hesabı altında paylaşıyorum. iyi diliyle yazdıklarım ise bu hesapta.
 
 ### Geliştirici ve sistem araçları
 
@@ -41,13 +41,23 @@ Açık kaynak projelerimi [Softviser](https://github.com/softviser) hesabı alt�
 | [stitchshot](https://github.com/softviser/stitchshot) | Birden fazla ekran görüntüsünü tek bir uzun görselde birleştirir. | C#, Avalonia |
 | [fis-ocr](https://github.com/softviser/fis-ocr) | Yazar kasa fişlerini yerel yapay zekâ modelleriyle okuyup JSON'a çevirir. | Python, Ollama |
 
+### iyi dili ve kilim
+
+[iyi](https://iyi.dev) bir programlama dili, [kilim](https://github.com/Tuntii/kilim) de bu dilin arayüz kütüphanesi.
+
+| Proje | Ne yapar | Teknoloji |
+|---|---|---|
+| [kilim-winlook](https://github.com/hakansen/kilim-winlook) | kilim uygulamalarına Windows görünümü kazandıran bileşenler: tema, gruplu tablo, iletişim kutusu, tepsi simgesi, para girişi. | iyi, kilim |
+| [port-killer-iyi](https://github.com/hakansen/port-killer-iyi) | port-killer'ın iyi diliyle yeniden yazılmış hâli. Kurulum gerektirmeyen 2,2 MB'lık tek dosya. | iyi, kilim |
+| [kilim](https://github.com/Tuntii/kilim) | Tuntii'nin projesi. Maskeli metin ve para girişi alanıyla [katkıda bulundum](https://github.com/Tuntii/kilim/pull/286). | iyi |
+
 ## Kullandığım teknolojiler
 
 Bu liste açık kaynak projelerimin yanında, kaynak kodu kapalı işlerimi de kapsıyor.
 
 | Alan | Teknolojiler |
 |---|---|
-| Diller | TypeScript, JavaScript, C#, Python, PHP, Go, SQL, PowerShell |
+| Diller | TypeScript, JavaScript, C#, Python, PHP, Go, SQL, PowerShell, iyi |
 | Backend | Node.js, NestJS, Express, Fastify, Socket.IO, BullMQ |
 | Frontend | React, Next.js, Vue, Quasar, Vite, Tailwind CSS, Bootstrap, MUI |
 | Masaüstü ve mobil | .NET, WinForms, Avalonia, Electron, React Native (Expo) |
