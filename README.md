@@ -1,26 +1,71 @@
-# Projelerim ve Çalışmalarım
+# Merhaba, ben Hakan Şen
 
-Merhaba! Benim adım Hakan ŞEN, Uzun yıllardır bilgisayar dünyasının içerisinde birşeyler yapmaya çalışıyorum, uzun yıllar freelance olaran sonrasında yine uzun bir süre kurumsal dünyada çalıştıktan sonra şimdi tekrar freelancer olarak yazılım dünyasında kurumsal projelerde destekler veriyorum. Aynı zamanda Ankara Üniversitesi'nde öğrenim görmeye başladım yine bu alanda. Burada, çeşitli yazılım projelerimi, açık kaynak katkılarımı ve çalışmalarımı bulabilirsiniz. Yazılım geliştirme konusundaki tutkum, teknolojiyi kullanarak sorunları çözmek ve yenilikçi çözümler üretmek üzerine devam etmektedir.
+Uzun yıllardır yazılım geliştiriyorum. 2024'ten beri [Softviser Yazılım](https://softviser.com.tr) bünyesinde çalışıyorum; kurumların ve işletmelerin yazılım ihtiyaçlarına çözüm üretiyoruz.
 
-## Teknolojiler ve Araçlar
+Web uygulamaları, Windows masaüstü araçları, sistem ve ağ yönetimi yazılımları ve ERP entegrasyonları geliştiriyorum.
 
-- **Programlama Dilleri:** JavaScript, Node.js, Python, SQL
-- **Framework ve Kütüphaneler:** Quasar.js, Bootstrap, Vite, Vue, React
-- **Veritabanları:** Sql Serve, MySQL, PostgreSQL
-- **Diğer Araçlar:** OpenStack, Git, GitHub, npm
+## Ürünler ve projeler
 
-## Çalışmalarım
+| Proje | Ne yapar |
+|---|---|
+| [Kairo](https://kairotrack.com) | Ekipler için otomatik zaman takibi. Tuş kaydı tutmaz, ekran görüntüsü almaz. |
+| [Kairo İK](https://www.kairoik.com) | İzin, vardiya, giriş-çıkış, fazla mesai ve bordroyu Türkiye mevzuatına göre tek yerde toplar. |
+| [Pentago Online](https://pentago.online) | Bilgisayara ya da gerçek oyunculara karşı oynanan strateji ve zekâ oyunu. |
+| [portmole](https://portmole.com) | Softviser'de geliştirdiğimiz, yerel bir portu internete açan geliştirici tüneli. Terminalden ya da kodlama araçlarından kullanılır. [İstemcisi açık kaynak](https://github.com/portmole/portmole). |
+| [Last Z Auto Helper](https://hakansen.github.io/lastz-auto-helper/) | Last Z oyunu için Windows yardımcısı. |
 
-- **Node.js ile Sunucu İzleme:** OpenStack Gnocchi ve Keystone kullanarak birden fazla sunucunun metriklerini izlemek için bir Node.js betiği geliştirdim.
-- **Nebim V3 ERP ve Integrator:** Nebim V3 ERP ve Üretim modülleri için bir çok web tabanlı arabirim ve entegrasyon geliştirme fırsatım oldu, Sql Raporları konusunda da destek ve danışmanlıklarım mevcut.
-- **Veritabanı Projeleri:** Veritabanlarında performans iyileştirmeleri yapmak, büyük veri kümeleriyle çalışmak ve karmaşık sorgular yazmak üzerine projelerim var.
-- **Web Uygulamaları:** Quasar.js ve Bootstrap kullanarak kullanıcı dostu web uygulamaları geliştirdim. 
-- **API Entegrasyonları:** Farklı sistemlerle entegrasyonlar yaparak veri senkronizasyonu sağladım.
+## Açık kaynak projelerim
 
-## Katkıda Bulunmak
+Açık kaynak projelerimi [Softviser](https://github.com/softviser) hesabı altında paylaşıyorum.
 
-Projelerime katkıda bulunmak isterseniz, katkı yapmadan önce lütfen **katkı kılavuzunu** gözden geçirin. Ayrıca, sorunlar ve öneriler için **issue** oluşturabilirsiniz.
+### Geliştirici ve sistem araçları
+
+| Proje | Ne yapar | Teknoloji |
+|---|---|---|
+| [port-killer](https://github.com/softviser/port-killer) | Hangi programın hangi portu dinlediğini gösterir, takılı kalan geliştirme sunucularını tek tıkla kapatır. | C#, .NET 8 |
+| [port-gozcusu](https://github.com/softviser/port-gozcusu) | Yerel ağdaki açık portları tarar, değişiklik olduğunda bildirim verir. | C# |
+| [windowtrace](https://github.com/softviser/windowtrace) | Windows'ta açılıp kapanan her pencereyi hangi programın açtığını gösterir. | C# |
+| [log-okur](https://github.com/softviser/log-okur) | Yüzlerce MB'lık log dosyalarını belleğe yüklemeden açar, filtreler ve canlı izler. | C# |
+
+### Sunucu ve veritabanı
+
+| Proje | Ne yapar | Teknoloji |
+|---|---|---|
+| [sql-yedekci](https://github.com/softviser/sql-yedekci) | SQL Server veritabanlarını zamanlanmış olarak yedekler, sıkıştırır ve geri yükler. | C#, SQL Server |
+| [easy-ssl-installer-iis](https://github.com/softviser/easy-ssl-installer-iis) | IIS'e SSL sertifikası kurar, HTTPS bağlamalarını tek pencereden günceller. | PowerShell, WinForms |
+
+### Görüntü ve belge
+
+| Proje | Ne yapar | Teknoloji |
+|---|---|---|
+| [stitchshot](https://github.com/softviser/stitchshot) | Birden fazla ekran görüntüsünü tek bir uzun görselde birleştirir. | C#, Avalonia |
+| [fis-ocr](https://github.com/softviser/fis-ocr) | Yazar kasa fişlerini yerel yapay zekâ modelleriyle okuyup JSON'a çevirir. | Python, Ollama |
+
+## Kullandığım teknolojiler
+
+Bu liste açık kaynak projelerimin yanında, kaynak kodu kapalı işlerimi de kapsıyor.
+
+| Alan | Teknolojiler |
+|---|---|
+| Diller | TypeScript, JavaScript, C#, Python, PHP, Go, SQL, PowerShell |
+| Backend | Node.js, NestJS, Express, Fastify, Socket.IO, BullMQ |
+| Frontend | React, Next.js, Vue, Quasar, Vite, Tailwind CSS, Bootstrap, MUI |
+| Masaüstü ve mobil | .NET, WinForms, Avalonia, Electron, React Native (Expo) |
+| Veritabanı | SQL Server, PostgreSQL, MySQL, MongoDB, SQLite, Redis, Elasticsearch |
+| ORM ve CMS | Prisma, Knex, Payload CMS, Sanity |
+| Altyapı | Docker, GitHub Actions, Caddy, IIS, OpenStack |
+| Ağ ve izleme | SNMP, eBPF/XDP, SSH tünelleme |
+| Test | Playwright, Vitest, xUnit |
+
+## Kurumsal deneyim
+
+- **Nebim V3 ERP:** ERP ve üretim modülleri için web arayüzleri, Integrator entegrasyonları ve SQL raporları.
+- **Entegrasyon:** REST ve SOAP servisleriyle sistemler arası veri senkronizasyonu.
+- **Veritabanı:** Performans iyileştirme, büyük veri kümeleri ve karmaşık sorgular.
+- **Sunucu izleme:** OpenStack Gnocchi ve Keystone üzerinden birden fazla sunucunun metriklerini toplama.
 
 ## İletişim
 
-Bana [hakansen{at}gmail.com] üzerinden ulaşabilirsiniz.
+Yazılım ihtiyaçlarınız için [Softviser](https://softviser.com.tr/iletisim) üzerinden iletişime geçebilirsiniz. Bana doğrudan hakansen{at}gmail.com adresinden ulaşabilirsiniz.
+
+Açık kaynak projelerle ilgili hata ve önerileriniz için ilgili repoda issue açabilirsiniz.
