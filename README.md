@@ -48,6 +48,9 @@ Açık kaynak projelerimi [Softviser](https://github.com/softviser) hesabı alt�
 | Proje | Ne yapar | Teknoloji |
 |---|---|---|
 | [kilim-winlook](https://github.com/hakansen/kilim-winlook) | kilim uygulamalarına Windows görünümü kazandıran bileşenler: tema, gruplu tablo, iletişim kutusu, tepsi simgesi, para girişi. | iyi, kilim |
+| [Yokla](https://github.com/hakansen/iyi-yokla) | HTTP API'lerini denemek için Windows programı. OpenAPI ve Swagger tanımını okur, token'ı girişten sonra kendisi alır, istekleri art arda çalıştırır. | iyi, kilim |
+| [Silkele](https://github.com/hakansen/iyi-silkele) | Eski projelerde kalan `node_modules`, `target`, `bin` gibi klasörleri bulup Geri Dönüşüm Kutusu'na taşır. | iyi, kilim |
+| [Tarif](https://github.com/hakansen/iyi-tarif) | iyi ile yazılan API'ler için, üzerinden istek gönderilebilen belge sayfası. [Canlı demo](https://hakan.sen.com.tr/tarif/). | iyi |
 | [port-killer-iyi](https://github.com/hakansen/port-killer-iyi) | port-killer'ın iyi diliyle yeniden yazılmış hâli. Kurulum gerektirmeyen 2,2 MB'lık tek dosya. | iyi, kilim |
 | [kilim](https://github.com/Tuntii/kilim) | Tuntii'nin projesi. Maskeli metin ve para girişi alanıyla [katkıda bulundum](https://github.com/Tuntii/kilim/pull/286). | iyi |
 
